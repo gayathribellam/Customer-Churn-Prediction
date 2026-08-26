@@ -8,6 +8,13 @@ Customer churn is a major challenge for businesses. Identifying customers who ar
 
 This project analyzes customer demographics, services, account details, and billing information to understand churn patterns and build machine learning models for customer churn prediction.
 
+## 📂 Dataset
+
+The dataset used in this project is the **Telco Customer Churn dataset**, containing information about 7,043 customers and 21 features.
+
+📌 **Dataset:** [Telco Customer Churn Dataset](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+
+
 ## 🔄 Project Workflow
 
 - Data Cleaning
