@@ -15,6 +15,19 @@ The dataset used in this project is the **Telco Customer Churn dataset**, contai
 📌 **Dataset:** [Telco Customer Churn Dataset](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
 
+## 📓 Project Notebooks
+
+Each notebook has saved outputs and can run independently. Follow the links in order to explore the full analysis.
+
+| Notebook | What it covers |
+|---|---|
+| [01 · Exploratory Data Analysis](notebooks/01_eda.ipynb) | Missing charges, service categories, customer groups and churn patterns |
+| [02 · Feature Engineering](notebooks/02_feature_engineering.ipynb) | Statistical tests, effect sizes, encoding, feature selection and scaling |
+| [03 · Model Training](notebooks/03_model_training.ipynb) | Five classifiers compared using full and reduced feature sets |
+| [04 · Evaluation](notebooks/04_evaluation.ipynb) | Logistic regression, classification report, confusion matrix and ROC curve |
+
+To run locally, install the dependencies with `python -m pip install -r requirements.txt`. Download the dataset linked above, extract `WA_Fn-UseC_-Telco-Customer-Churn.csv` into a `data/` folder at the repository root, and open any notebook in Jupyter or VS Code. On Kaggle, attach the Telco Customer Churn dataset.
+
 ## 🔄 Project Workflow
 
 - Data Cleaning
